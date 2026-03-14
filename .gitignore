@@ -1,0 +1,6 @@
+.env
+.tmp/
+.claude/
+*.pdf
+token.json
+credentials.json
